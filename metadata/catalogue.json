@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-vinciolo1603",
+  "source_url": "https://www.metmuseum.org/art/collection/search/358421",
+  "object": {
+    "code": "vinciolo1603",
+    "title": "Les Secondes Oeuvres, et Subtiles Inventions De Lingerie du Seigneur Federic de Vinciolo Venitien",
+    "author": "Federico de Vinciolo",
+    "publisher": "Jean Le Clerc",
+    "place": "Paris",
+    "year": 1603,
+    "first_edition": 1594,
+    "holder": "The Metropolitan Museum of Art",
+    "accession": "39.30(1-76)",
+    "record_url": "https://www.metmuseum.org/art/collection/search/358421",
+    "rights": "Public-domain designs. Met Open Access source scans (CC0), linked here.",
+    "kind": "printed pattern book (woodcut)",
+    "status": "First pass · 41 draft grids",
+    "work_group": "vinciolo-secondes",
+    "notes": "Federico de Vinciolo’s Secondes Oeuvres is a distinct work from the 1588 Les Singuliers. This pass covers visibly counted designs. Archive leaf numbers refer to the digital scan and may combine more than one original page."
+  },
+  "overview": {
+    "archive_page_count": 77,
+    "eligible_design_pages": 59,
+    "archive_date_as_listed": "1603"
+  },
+  "references": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/358421",
+      "description": "<div>Vinciolo, Federico de. (1603). <i>Les Secondes Oeuvres, et Subtiles Inventions De Lingerie du Seigneur Federic de Vinciolo Venitien</i>. Paris: David Le Clerc et Jean Le Clerc.</div><div><br /></div><div>Title page with border, advice to reader, empty wreath (for portrait of Catherine de Bourbon), dedication, sonnet in Catherine's honor, sonnet honoring ladies, privilege, 64 pages of designs, 47 pages of grid patterns, 5 pages of discourse about lacing (all text with woodcut initial letters).</div><div><br /></div>Dimensions: 9 7/16 x 6 1/2 in. (24 x 16.5 cm)<br /><div>MET Accession Number: 39.30</div><div><br /></div>Available at: <a href=\"https://www.metmuseum.org/art/collection/search/358421\" rel=\"ugc nofollow\">https://www.metmuseum.org/art/collection/search/358421</a><br /><div>Identified as Open Access, CC0, by The Metropolitan Museum of Art (New York, New York).</div><div><br /></div>Related to the series:<br />1. Charted Embroidery Patterns of the Renaissance <br />2. Early Modern Embroidery and Lace Pattern Books"
+    },
+    {
+      "title": "Vinciolo—36 Years",
+      "url": "https://archive.org/details/Vinciolo36Years3",
+      "year": 2016,
+      "role": "secondary chart reference",
+      "scope": "CEPR re-chartings and historical folio concordance. This dataset records the index candidates for the 1603 Met copy."
+    },
+    {
+      "title": "Vinciolo’s Lace",
+      "url": "https://guillochon.github.io/vinciolo-lace/",
+      "source_type": "Computational reconstruction",
+      "scope": "Further grid readings from this edition, with separate text exports."
+    }
+  ],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/Vinciolo1603SecondesMET",
+      "role": "exact source scan"
+    }
+  ],
+  "gallery_source": {
+    "source_type": "Original edition scan",
+    "year": 1603,
+    "title": "Les Secondes Oeuvres, et Subtiles Inventions De Lingerie du Seigneur Federic de Vinciolo Venitien",
+    "url": "https://archive.org/details/Vinciolo1603SecondesMET",
+    "scope": "The Met’s 1603 Paris edition is the source of the first-pass grids."
+  }
+}

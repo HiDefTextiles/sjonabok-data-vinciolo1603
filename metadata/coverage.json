@@ -1,0 +1,4241 @@
+{
+  "toolkit_revision": "b01139c3b76e56953350c69b91016346e196ed89",
+  "archive_item": "Vinciolo1603SecondesMET",
+  "pages": [
+    {
+      "page": "n0",
+      "scan_page_type": "Title",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n0/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [
+        {
+          "name": "n0_b1",
+          "box": [
+            104,
+            157,
+            501,
+            648
+          ],
+          "angle": 1.449999999999986,
+          "rows": 39,
+          "cols": 31,
+          "pitch_x": 12.7,
+          "pitch_y": 12.7,
+          "threshold": 0.663,
+          "uncertain": 362,
+          "fill": 0.499
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n1",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n1/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [
+        {
+          "name": "n1_b1",
+          "box": [
+            118,
+            161,
+            452,
+            660
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 6,
+          "cols": 17,
+          "pitch_x": 20.49,
+          "pitch_y": 20.49,
+          "threshold": 0.714,
+          "uncertain": 31,
+          "fill": 0.255
+        },
+        {
+          "name": "n1_b2",
+          "box": [
+            118,
+            161,
+            452,
+            660
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 6,
+          "cols": 17,
+          "pitch_x": 20.49,
+          "pitch_y": 20.49,
+          "threshold": 0.714,
+          "uncertain": 12,
+          "fill": 0.402
+        },
+        {
+          "name": "n1_b3",
+          "box": [
+            118,
+            161,
+            452,
+            660
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 4,
+          "cols": 17,
+          "pitch_x": 20.49,
+          "pitch_y": 20.49,
+          "threshold": 0.714,
+          "uncertain": 20,
+          "fill": 0.353
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n2",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n2/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [
+        {
+          "name": "n2_b1",
+          "box": [
+            143,
+            169,
+            586,
+            660
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 31,
+          "cols": 28,
+          "pitch_x": 16.13,
+          "pitch_y": 16.13,
+          "threshold": 0.667,
+          "uncertain": 199,
+          "fill": 0.381
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n3",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n3/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n4",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n4/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [
+        {
+          "name": "n4_b1",
+          "box": [
+            136,
+            304,
+            477,
+            611
+          ],
+          "angle": 0.3999999999999897,
+          "rows": 13,
+          "cols": 19,
+          "pitch_x": 17.93,
+          "pitch_y": 17.93,
+          "threshold": 0.722,
+          "uncertain": 45,
+          "fill": 0.713
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n5",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n5/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [
+        {
+          "name": "n5_b1",
+          "box": [
+            136,
+            304,
+            477,
+            611
+          ],
+          "angle": 0.3999999999999897,
+          "rows": 13,
+          "cols": 19,
+          "pitch_x": 17.93,
+          "pitch_y": 17.93,
+          "threshold": 0.722,
+          "uncertain": 45,
+          "fill": 0.713
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n6",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n6/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [
+        {
+          "name": "n6_b1",
+          "box": [
+            141,
+            176,
+            585,
+            666
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 27,
+          "cols": 23,
+          "pitch_x": 17.9,
+          "pitch_y": 17.9,
+          "threshold": 0.471,
+          "uncertain": 129,
+          "fill": 0.298
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n7",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n7/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n7_b1",
+          "box": [
+            219,
+            353,
+            1022,
+            1339
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 80,
+          "cols": 68,
+          "pitch_x": 11.93,
+          "pitch_y": 11.93,
+          "threshold": 0.494,
+          "uncertain": 803,
+          "fill": 0.554,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_7_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n7_b1",
+            "box": [
+              48,
+              177,
+              510,
+              672
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 46,
+            "cols": 42,
+            "pitch_x": 10.89,
+            "pitch_y": 10.89,
+            "threshold": 0.518,
+            "uncertain": 403,
+            "fill": 0.525
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n8",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n8/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n8_b1",
+          "box": [
+            215,
+            340,
+            998,
+            1363
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 4,
+          "cols": 121,
+          "pitch_x": 6.46,
+          "pitch_y": 6.46,
+          "threshold": 0.541,
+          "uncertain": 62,
+          "fill": 0.093,
+          "review_selected": false,
+          "review_note": "Visual grid read needs a better fit before publication."
+        },
+        {
+          "name": "n8_b2",
+          "box": [
+            215,
+            340,
+            998,
+            1363
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 152,
+          "cols": 121,
+          "pitch_x": 6.46,
+          "pitch_y": 6.46,
+          "threshold": 0.541,
+          "uncertain": 5542,
+          "fill": 0.443,
+          "review_selected": false,
+          "review_note": "Visual grid read needs a better fit before publication."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n8_b1",
+            "box": [
+              49,
+              171,
+              498,
+              681
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 38,
+            "cols": 36,
+            "pitch_x": 11.16,
+            "pitch_y": 11.16,
+            "threshold": 0.573,
+            "uncertain": 446,
+            "fill": 0.708
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n9",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n9/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n9_b1",
+          "box": [
+            222,
+            346,
+            995,
+            1333
+          ],
+          "angle": 0.9999999999999876,
+          "rows": 123,
+          "cols": 95,
+          "pitch_x": 8.16,
+          "pitch_y": 8.16,
+          "threshold": 0.553,
+          "uncertain": 2962,
+          "fill": 0.518,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_9_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n9_b1",
+            "box": [
+              51,
+              173,
+              498,
+              676
+            ],
+            "angle": 0.9999999999999876,
+            "rows": 23,
+            "cols": 19,
+            "pitch_x": 21.42,
+            "pitch_y": 21.42,
+            "threshold": 0.561,
+            "uncertain": 103,
+            "fill": 0.661
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n10",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n10/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n10_b1",
+          "box": [
+            101,
+            330,
+            1002,
+            1337
+          ],
+          "angle": 1.5499999999999856,
+          "rows": 160,
+          "cols": 144,
+          "pitch_x": 6.28,
+          "pitch_y": 6.28,
+          "threshold": 0.565,
+          "uncertain": 4630,
+          "fill": 0.41,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_10_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n11",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n11/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n11_b1",
+          "box": [
+            104,
+            299,
+            1000,
+            1357
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 176,
+          "cols": 149,
+          "pitch_x": 6.01,
+          "pitch_y": 6.01,
+          "threshold": 0.482,
+          "uncertain": 2547,
+          "fill": 0.465,
+          "review_selected": false,
+          "review_note": "Visual grid read needs a better fit before publication."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n11_b1",
+            "box": [
+              52,
+              154,
+              500,
+              679
+            ],
+            "angle": -0.6000000000000068,
+            "rows": 41,
+            "cols": 37,
+            "pitch_x": 12.2,
+            "pitch_y": 12.2,
+            "threshold": 0.522,
+            "uncertain": 484,
+            "fill": 0.599
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n12",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n12/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n12_b1",
+          "box": [
+            203,
+            354,
+            992,
+            988
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 96,
+          "cols": 121,
+          "pitch_x": 6.48,
+          "pitch_y": 6.48,
+          "threshold": 0.576,
+          "uncertain": 2351,
+          "fill": 0.419,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_12_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n13",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n13/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n13_b1",
+          "box": [
+            105,
+            342,
+            988,
+            1369
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 163,
+          "cols": 142,
+          "pitch_x": 6.26,
+          "pitch_y": 6.26,
+          "threshold": 0.518,
+          "uncertain": 2964,
+          "fill": 0.373,
+          "review_selected": false,
+          "review_note": "Visual grid read needs a better fit before publication."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n13_b1",
+            "box": [
+              53,
+              152,
+              494,
+              678
+            ],
+            "angle": -0.5500000000000069,
+            "rows": 15,
+            "cols": 12,
+            "pitch_x": 34.12,
+            "pitch_y": 34.12,
+            "threshold": 0.565,
+            "uncertain": 80,
+            "fill": 0.578
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n14",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n14/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n14_b1",
+          "box": [
+            200,
+            601,
+            985,
+            1354
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 117,
+          "cols": 122,
+          "pitch_x": 6.47,
+          "pitch_y": 6.47,
+          "threshold": 0.573,
+          "uncertain": 3264,
+          "fill": 0.391,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_14_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n14_b1",
+            "box": [
+              52,
+              156,
+              493,
+              692
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 28,
+            "cols": 25,
+            "pitch_x": 16.64,
+            "pitch_y": 16.64,
+            "threshold": 0.58,
+            "uncertain": 213,
+            "fill": 0.449
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n15",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n15/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n15_b1",
+          "box": [
+            214,
+            368,
+            1008,
+            1362
+          ],
+          "angle": -0.40000000000000746,
+          "rows": 156,
+          "cols": 126,
+          "pitch_x": 6.31,
+          "pitch_y": 6.31,
+          "threshold": 0.565,
+          "uncertain": 3509,
+          "fill": 0.4,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_15_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n16",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n16/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n16_b1",
+          "box": [
+            218,
+            321,
+            969,
+            1294
+          ],
+          "angle": -0.250000000000008,
+          "rows": 7,
+          "cols": 120,
+          "pitch_x": 6.3,
+          "pitch_y": 6.3,
+          "threshold": 0.576,
+          "uncertain": 38,
+          "fill": 0.108,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        },
+        {
+          "name": "n16_b2",
+          "box": [
+            218,
+            321,
+            969,
+            1294
+          ],
+          "angle": -0.250000000000008,
+          "rows": 145,
+          "cols": 119,
+          "pitch_x": 6.3,
+          "pitch_y": 6.3,
+          "threshold": 0.576,
+          "uncertain": 3677,
+          "fill": 0.354,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_16_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n17",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n17/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n17_b1",
+          "box": [
+            98,
+            302,
+            1007,
+            1376
+          ],
+          "angle": 1.0999999999999872,
+          "rows": 162,
+          "cols": 139,
+          "pitch_x": 6.53,
+          "pitch_y": 6.53,
+          "threshold": 0.502,
+          "uncertain": 2588,
+          "fill": 0.435,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_17_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n17_b1",
+            "box": [
+              49,
+              172,
+              504,
+              688
+            ],
+            "angle": 1.0499999999999874,
+            "rows": 23,
+            "cols": 20,
+            "pitch_x": 22.14,
+            "pitch_y": 22.14,
+            "threshold": 0.525,
+            "uncertain": 187,
+            "fill": 0.552
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n18",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n18/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n18_b1",
+          "box": [
+            97,
+            329,
+            974,
+            1385
+          ],
+          "angle": -0.15000000000000835,
+          "rows": 155,
+          "cols": 129,
+          "pitch_x": 6.8,
+          "pitch_y": 6.8,
+          "threshold": 0.529,
+          "uncertain": 2759,
+          "fill": 0.349,
+          "review_selected": false,
+          "review_note": "Visual grid read needs a better fit before publication."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n18_b1",
+            "box": [
+              49,
+              155,
+              487,
+              679
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 111,
+            "cols": 93,
+            "pitch_x": 4.7,
+            "pitch_y": 4.7,
+            "threshold": 0.596,
+            "uncertain": 2877,
+            "fill": 0.587
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n19",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n19/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n19_b1",
+          "box": [
+            98,
+            348,
+            985,
+            1367
+          ],
+          "angle": 0.599999999999989,
+          "rows": 124,
+          "cols": 107,
+          "pitch_x": 8.25,
+          "pitch_y": 8.25,
+          "threshold": 0.561,
+          "uncertain": 2594,
+          "fill": 0.523,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_19_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n19_b1",
+            "box": [
+              49,
+              163,
+              493,
+              683
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 32,
+            "cols": 27,
+            "pitch_x": 15.06,
+            "pitch_y": 15.06,
+            "threshold": 0.588,
+            "uncertain": 351,
+            "fill": 0.598
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n20",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n20/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n20_b1",
+          "box": [
+            215,
+            369,
+            986,
+            1362
+          ],
+          "angle": 0.599999999999989,
+          "rows": 122,
+          "cols": 93,
+          "pitch_x": 8.18,
+          "pitch_y": 8.18,
+          "threshold": 0.565,
+          "uncertain": 2352,
+          "fill": 0.496,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_20_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n20_b1",
+            "box": [
+              52,
+              165,
+              493,
+              681
+            ],
+            "angle": 0.599999999999989,
+            "rows": 13,
+            "cols": 9,
+            "pitch_x": 42.18,
+            "pitch_y": 42.18,
+            "threshold": 0.608,
+            "uncertain": 39,
+            "fill": 0.598
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n21",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n21/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n21_b1",
+          "box": [
+            189,
+            361,
+            973,
+            1356
+          ],
+          "angle": 0.49999999999998934,
+          "rows": 121,
+          "cols": 94,
+          "pitch_x": 8.21,
+          "pitch_y": 8.21,
+          "threshold": 0.541,
+          "uncertain": 2340,
+          "fill": 0.564,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_21_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n22",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n22/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n22_b1",
+          "box": [
+            203,
+            360,
+            984,
+            1356
+          ],
+          "angle": 0.8499999999999881,
+          "rows": 117,
+          "cols": 93,
+          "pitch_x": 8.27,
+          "pitch_y": 8.27,
+          "threshold": 0.545,
+          "uncertain": 2999,
+          "fill": 0.549,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_22_p1"
+        },
+        {
+          "name": "n22_b2",
+          "box": [
+            203,
+            360,
+            984,
+            1356
+          ],
+          "angle": 0.8499999999999881,
+          "rows": 4,
+          "cols": 93,
+          "pitch_x": 8.27,
+          "pitch_y": 8.27,
+          "threshold": 0.545,
+          "uncertain": 120,
+          "fill": 0.452,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n22_b1",
+            "box": [
+              50,
+              156,
+              492,
+              678
+            ],
+            "angle": 0.7999999999999883,
+            "rows": 17,
+            "cols": 17,
+            "pitch_x": 23.23,
+            "pitch_y": 23.23,
+            "threshold": 0.612,
+            "uncertain": 119,
+            "fill": 0.612
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n23",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n23/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n23_b1",
+          "box": [
+            237,
+            368,
+            1016,
+            1360
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 84,
+          "cols": 122,
+          "pitch_x": 6.36,
+          "pitch_y": 6.36,
+          "threshold": 0.545,
+          "uncertain": 3035,
+          "fill": 0.479,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_23_p1"
+        },
+        {
+          "name": "n23_b2",
+          "box": [
+            237,
+            368,
+            1016,
+            1360
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 70,
+          "cols": 122,
+          "pitch_x": 6.36,
+          "pitch_y": 6.36,
+          "threshold": 0.545,
+          "uncertain": 2068,
+          "fill": 0.504,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_23_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n24",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n24/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n24_b1",
+          "box": [
+            210,
+            352,
+            997,
+            1349
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 122,
+          "cols": 95,
+          "pitch_x": 8.19,
+          "pitch_y": 8.19,
+          "threshold": 0.565,
+          "uncertain": 2348,
+          "fill": 0.516,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_24_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n24_b1",
+            "box": [
+              51,
+              157,
+              499,
+              675
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 111,
+            "cols": 95,
+            "pitch_x": 4.7,
+            "pitch_y": 4.7,
+            "threshold": 0.588,
+            "uncertain": 1801,
+            "fill": 0.561
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n25",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n25/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n25_b1",
+          "box": [
+            198,
+            362,
+            984,
+            1354
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 108,
+          "cols": 85,
+          "pitch_x": 9.23,
+          "pitch_y": 9.23,
+          "threshold": 0.561,
+          "uncertain": 2917,
+          "fill": 0.54,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_25_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n25_b1",
+            "box": [
+              51,
+              154,
+              492,
+              677
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 88,
+            "cols": 74,
+            "pitch_x": 5.96,
+            "pitch_y": 5.96,
+            "threshold": 0.561,
+            "uncertain": 1101,
+            "fill": 0.52
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n26",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n26/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n26_b1",
+          "box": [
+            200,
+            369,
+            983,
+            1349
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 46,
+          "cols": 37,
+          "pitch_x": 20.81,
+          "pitch_y": 20.81,
+          "threshold": 0.584,
+          "uncertain": 461,
+          "fill": 0.593,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n26_b1",
+            "box": [
+              48,
+              158,
+              492,
+              675
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 32,
+            "cols": 27,
+            "pitch_x": 15.02,
+            "pitch_y": 15.02,
+            "threshold": 0.592,
+            "uncertain": 313,
+            "fill": 0.546
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n27",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n27/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n27_b1",
+          "box": [
+            97,
+            356,
+            968,
+            1365
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 121,
+          "cols": 104,
+          "pitch_x": 8.27,
+          "pitch_y": 8.27,
+          "threshold": 0.565,
+          "uncertain": 2469,
+          "fill": 0.531,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_27_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n27_b1",
+            "box": [
+              49,
+              160,
+              484,
+              681
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 4,
+            "cols": 72,
+            "pitch_x": 6.1,
+            "pitch_y": 6.1,
+            "threshold": 0.58,
+            "uncertain": 11,
+            "fill": 0.042
+          },
+          {
+            "name": "n27_b2",
+            "box": [
+              49,
+              160,
+              484,
+              681
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 11,
+            "cols": 72,
+            "pitch_x": 6.1,
+            "pitch_y": 6.1,
+            "threshold": 0.58,
+            "uncertain": 124,
+            "fill": 0.602
+          },
+          {
+            "name": "n27_b3",
+            "box": [
+              49,
+              160,
+              484,
+              681
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 64,
+            "cols": 72,
+            "pitch_x": 6.1,
+            "pitch_y": 6.1,
+            "threshold": 0.58,
+            "uncertain": 723,
+            "fill": 0.547
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n28",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n28/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n28_b1",
+          "box": [
+            100,
+            344,
+            969,
+            1368
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 140,
+          "cols": 120,
+          "pitch_x": 7.25,
+          "pitch_y": 7.25,
+          "threshold": 0.549,
+          "uncertain": 2390,
+          "fill": 0.405,
+          "review_selected": false,
+          "review_note": "Visual grid read needs a better fit before publication."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n28_b1",
+            "box": [
+              50,
+              155,
+              485,
+              679
+            ],
+            "angle": -0.5000000000000071,
+            "rows": 16,
+            "cols": 12,
+            "pitch_x": 28.5,
+            "pitch_y": 28.5,
+            "threshold": 0.561,
+            "uncertain": 118,
+            "fill": 0.391
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n29",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n29/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n29_b1",
+          "box": [
+            210,
+            359,
+            989,
+            1352
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 42,
+          "cols": 32,
+          "pitch_x": 22.0,
+          "pitch_y": 22.0,
+          "threshold": 0.592,
+          "uncertain": 374,
+          "fill": 0.573,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n29_b1",
+            "box": [
+              49,
+              157,
+              495,
+              676
+            ],
+            "angle": -0.5500000000000069,
+            "rows": 29,
+            "cols": 25,
+            "pitch_x": 16.0,
+            "pitch_y": 16.0,
+            "threshold": 0.596,
+            "uncertain": 268,
+            "fill": 0.51
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n30",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n30/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n30_b1",
+          "box": [
+            195,
+            351,
+            971,
+            1347
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 44,
+          "cols": 35,
+          "pitch_x": 21.12,
+          "pitch_y": 21.12,
+          "threshold": 0.608,
+          "uncertain": 376,
+          "fill": 0.606,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n30_b1",
+            "box": [
+              50,
+              154,
+              486,
+              674
+            ],
+            "angle": -0.5500000000000069,
+            "rows": 26,
+            "cols": 23,
+            "pitch_x": 17.64,
+            "pitch_y": 17.64,
+            "threshold": 0.592,
+            "uncertain": 231,
+            "fill": 0.545
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n31",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n31/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n31_b1",
+          "box": [
+            100,
+            354,
+            967,
+            1358
+          ],
+          "angle": -0.8500000000000059,
+          "rows": 157,
+          "cols": 135,
+          "pitch_x": 6.41,
+          "pitch_y": 6.41,
+          "threshold": 0.533,
+          "uncertain": 2463,
+          "fill": 0.369,
+          "review_selected": false,
+          "review_note": "Visual grid read needs a better fit before publication."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n31_b1",
+            "box": [
+              50,
+              159,
+              483,
+              679
+            ],
+            "angle": -0.800000000000006,
+            "rows": 15,
+            "cols": 11,
+            "pitch_x": 36.38,
+            "pitch_y": 36.38,
+            "threshold": 0.608,
+            "uncertain": 55,
+            "fill": 0.594
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n32",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n32/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n32_b1",
+          "box": [
+            187,
+            353,
+            972,
+            1344
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 57,
+          "cols": 48,
+          "pitch_x": 16.2,
+          "pitch_y": 16.2,
+          "threshold": 0.604,
+          "uncertain": 436,
+          "fill": 0.549,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n32_b1",
+            "box": [
+              52,
+              155,
+              481,
+              672
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 5,
+            "cols": 91,
+            "pitch_x": 4.72,
+            "pitch_y": 4.72,
+            "threshold": 0.616,
+            "uncertain": 20,
+            "fill": 0.037
+          },
+          {
+            "name": "n32_b2",
+            "box": [
+              52,
+              155,
+              481,
+              672
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 103,
+            "cols": 91,
+            "pitch_x": 4.72,
+            "pitch_y": 4.72,
+            "threshold": 0.616,
+            "uncertain": 1944,
+            "fill": 0.549
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n33",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n33/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n33_b1",
+          "box": [
+            216,
+            353,
+            982,
+            1344
+          ],
+          "angle": -0.6500000000000066,
+          "rows": 55,
+          "cols": 42,
+          "pitch_x": 17.52,
+          "pitch_y": 17.52,
+          "threshold": 0.62,
+          "uncertain": 445,
+          "fill": 0.565,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n33_b1",
+            "box": [
+              104,
+              154,
+              489,
+              672
+            ],
+            "angle": -0.6500000000000066,
+            "rows": 32,
+            "cols": 24,
+            "pitch_x": 14.5,
+            "pitch_y": 14.5,
+            "threshold": 0.62,
+            "uncertain": 269,
+            "fill": 0.573
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n34",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n34/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n34_b1",
+          "box": [
+            206,
+            370,
+            984,
+            1355
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 33,
+          "cols": 26,
+          "pitch_x": 28.84,
+          "pitch_y": 28.84,
+          "threshold": 0.584,
+          "uncertain": 292,
+          "fill": 0.476,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n34_b1",
+            "box": [
+              104,
+              161,
+              492,
+              678
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 27,
+            "cols": 21,
+            "pitch_x": 17.28,
+            "pitch_y": 17.28,
+            "threshold": 0.592,
+            "uncertain": 234,
+            "fill": 0.522
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n35",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n35/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n35_b1",
+          "box": [
+            203,
+            321,
+            988,
+            1353
+          ],
+          "angle": 0.3499999999999899,
+          "rows": 5,
+          "cols": 75,
+          "pitch_x": 10.55,
+          "pitch_y": 10.55,
+          "threshold": 0.573,
+          "uncertain": 46,
+          "fill": 0.213,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        },
+        {
+          "name": "n35_b2",
+          "box": [
+            203,
+            321,
+            988,
+            1353
+          ],
+          "angle": 0.3499999999999899,
+          "rows": 92,
+          "cols": 75,
+          "pitch_x": 10.55,
+          "pitch_y": 10.55,
+          "threshold": 0.573,
+          "uncertain": 1320,
+          "fill": 0.48,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_35_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n35_b1",
+            "box": [
+              51,
+              161,
+              492,
+              676
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 55,
+            "cols": 48,
+            "pitch_x": 8.75,
+            "pitch_y": 8.75,
+            "threshold": 0.584,
+            "uncertain": 523,
+            "fill": 0.557
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n36",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n36/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n36_b1",
+          "box": [
+            187,
+            358,
+            979,
+            1352
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 70,
+          "cols": 59,
+          "pitch_x": 13.45,
+          "pitch_y": 13.45,
+          "threshold": 0.569,
+          "uncertain": 683,
+          "fill": 0.529,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_36_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n37",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n37/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n37_b1",
+          "box": [
+            197,
+            360,
+            974,
+            1352
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 26,
+          "cols": 36,
+          "pitch_x": 18.8,
+          "pitch_y": 18.8,
+          "threshold": 0.58,
+          "uncertain": 149,
+          "fill": 0.568,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        },
+        {
+          "name": "n37_b2",
+          "box": [
+            197,
+            360,
+            974,
+            1352
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 26,
+          "cols": 41,
+          "pitch_x": 18.8,
+          "pitch_y": 18.8,
+          "threshold": 0.58,
+          "uncertain": 275,
+          "fill": 0.628,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n37_b1",
+            "box": [
+              50,
+              158,
+              487,
+              676
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 59,
+            "cols": 46,
+            "pitch_x": 8.79,
+            "pitch_y": 8.79,
+            "threshold": 0.592,
+            "uncertain": 635,
+            "fill": 0.594
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n38",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n38/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n38_b1",
+          "box": [
+            191,
+            370,
+            981,
+            1342
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 44,
+          "cols": 35,
+          "pitch_x": 22.22,
+          "pitch_y": 22.22,
+          "threshold": 0.569,
+          "uncertain": 400,
+          "fill": 0.57,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n38_b1",
+            "box": [
+              51,
+              158,
+              491,
+              671
+            ],
+            "angle": -0.6000000000000068,
+            "rows": 16,
+            "cols": 16,
+            "pitch_x": 24.59,
+            "pitch_y": 24.59,
+            "threshold": 0.584,
+            "uncertain": 113,
+            "fill": 0.562
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n39",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n39/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n39_b1",
+          "box": [
+            196,
+            363,
+            966,
+            1341
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 109,
+          "cols": 85,
+          "pitch_x": 9.11,
+          "pitch_y": 9.11,
+          "threshold": 0.6,
+          "uncertain": 2073,
+          "fill": 0.534,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_39_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n39_b1",
+            "box": [
+              50,
+              158,
+              481,
+              671
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 20,
+            "cols": 17,
+            "pitch_x": 22.04,
+            "pitch_y": 22.04,
+            "threshold": 0.573,
+            "uncertain": 131,
+            "fill": 0.482
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n40",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n40/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n40_b1",
+          "box": [
+            195,
+            357,
+            972,
+            1341
+          ],
+          "angle": -1.2000000000000046,
+          "rows": 98,
+          "cols": 84,
+          "pitch_x": 9.33,
+          "pitch_y": 9.33,
+          "threshold": 0.604,
+          "uncertain": 1816,
+          "fill": 0.579,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_40_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n41",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n41/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n41_b1",
+          "box": [
+            207,
+            359,
+            974,
+            1345
+          ],
+          "angle": -0.6500000000000066,
+          "rows": 68,
+          "cols": 53,
+          "pitch_x": 14.5,
+          "pitch_y": 14.5,
+          "threshold": 0.573,
+          "uncertain": 702,
+          "fill": 0.568,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n41_b1",
+            "box": [
+              48,
+              157,
+              487,
+              673
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 28,
+            "cols": 24,
+            "pitch_x": 16.28,
+            "pitch_y": 16.28,
+            "threshold": 0.584,
+            "uncertain": 247,
+            "fill": 0.597
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n42",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n42/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n42_b1",
+          "box": [
+            189,
+            337,
+            987,
+            1330
+          ],
+          "angle": -2.1000000000000014,
+          "rows": 36,
+          "cols": 31,
+          "pitch_x": 25.7,
+          "pitch_y": 25.7,
+          "threshold": 0.604,
+          "uncertain": 342,
+          "fill": 0.589,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n42_b1",
+            "box": [
+              49,
+              147,
+              494,
+              665
+            ],
+            "angle": -1.7500000000000027,
+            "rows": 15,
+            "cols": 12,
+            "pitch_x": 33.19,
+            "pitch_y": 33.19,
+            "threshold": 0.561,
+            "uncertain": 26,
+            "fill": 0.522
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n43",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n43/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n43_b1",
+          "box": [
+            96,
+            343,
+            947,
+            1362
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 111,
+          "cols": 93,
+          "pitch_x": 9.14,
+          "pitch_y": 9.14,
+          "threshold": 0.58,
+          "uncertain": 2473,
+          "fill": 0.566,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_43_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n43_b1",
+            "box": [
+              48,
+              169,
+              472,
+              681
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 31,
+            "cols": 23,
+            "pitch_x": 16.42,
+            "pitch_y": 16.42,
+            "threshold": 0.537,
+            "uncertain": 270,
+            "fill": 0.578
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n44",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n44/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n44_b1",
+          "box": [
+            98,
+            340,
+            956,
+            1373
+          ],
+          "angle": -1.5000000000000036,
+          "rows": 172,
+          "cols": 143,
+          "pitch_x": 6.0,
+          "pitch_y": 6.0,
+          "threshold": 0.498,
+          "uncertain": 2128,
+          "fill": 0.531,
+          "review_selected": false,
+          "review_note": "Visual grid read needs a better fit before publication."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n44_b1",
+            "box": [
+              49,
+              146,
+              478,
+              667
+            ],
+            "angle": -1.5000000000000036,
+            "rows": 16,
+            "cols": 15,
+            "pitch_x": 26.5,
+            "pitch_y": 26.5,
+            "threshold": 0.482,
+            "uncertain": 68,
+            "fill": 0.496
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n45",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n45/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n45_b1",
+          "box": [
+            88,
+            348,
+            955,
+            1341
+          ],
+          "angle": -0.15000000000000835,
+          "rows": 66,
+          "cols": 57,
+          "pitch_x": 15.24,
+          "pitch_y": 15.24,
+          "threshold": 0.525,
+          "uncertain": 552,
+          "fill": 0.532,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n46",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n46/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n46_b1",
+          "box": [
+            179,
+            350,
+            967,
+            1358
+          ],
+          "angle": -1.6000000000000032,
+          "rows": 10,
+          "cols": 12,
+          "pitch_x": 63.91,
+          "pitch_y": 63.91,
+          "threshold": 0.467,
+          "uncertain": 45,
+          "fill": 0.525,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        },
+        {
+          "name": "n46_b2",
+          "box": [
+            179,
+            350,
+            967,
+            1358
+          ],
+          "angle": -1.6000000000000032,
+          "rows": 5,
+          "cols": 10,
+          "pitch_x": 63.91,
+          "pitch_y": 63.91,
+          "threshold": 0.467,
+          "uncertain": 25,
+          "fill": 0.62,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n46_b1",
+            "box": [
+              46,
+              176,
+              484,
+              679
+            ],
+            "angle": -1.6000000000000032,
+            "rows": 34,
+            "cols": 30,
+            "pitch_x": 14.69,
+            "pitch_y": 14.69,
+            "threshold": 0.51,
+            "uncertain": 206,
+            "fill": 0.611
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n47",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n47/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n47_b1",
+          "box": [
+            94,
+            365,
+            939,
+            1372
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 6,
+          "cols": 67,
+          "pitch_x": 12.06,
+          "pitch_y": 12.06,
+          "threshold": 0.486,
+          "uncertain": 120,
+          "fill": 0.766,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        },
+        {
+          "name": "n47_b2",
+          "box": [
+            94,
+            365,
+            939,
+            1372
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 6,
+          "cols": 67,
+          "pitch_x": 12.06,
+          "pitch_y": 12.06,
+          "threshold": 0.486,
+          "uncertain": 73,
+          "fill": 0.577,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        },
+        {
+          "name": "n47_b3",
+          "box": [
+            94,
+            365,
+            939,
+            1372
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 57,
+          "cols": 69,
+          "pitch_x": 12.06,
+          "pitch_y": 12.06,
+          "threshold": 0.486,
+          "uncertain": 822,
+          "fill": 0.626,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_47_p3"
+        },
+        {
+          "name": "n47_b4",
+          "box": [
+            94,
+            365,
+            939,
+            1372
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 6,
+          "cols": 70,
+          "pitch_x": 12.06,
+          "pitch_y": 12.06,
+          "threshold": 0.486,
+          "uncertain": 34,
+          "fill": 0.474,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n47_b1",
+            "box": [
+              47,
+              164,
+              470,
+              674
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 16,
+            "cols": 13,
+            "pitch_x": 31.18,
+            "pitch_y": 31.18,
+            "threshold": 0.455,
+            "uncertain": 66,
+            "fill": 0.543
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n48",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n48/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n48_b1",
+          "box": [
+            180,
+            364,
+            960,
+            1357
+          ],
+          "angle": -1.1500000000000048,
+          "rows": 96,
+          "cols": 74,
+          "pitch_x": 10.47,
+          "pitch_y": 10.47,
+          "threshold": 0.475,
+          "uncertain": 1486,
+          "fill": 0.638,
+          "review_selected": false,
+          "review_note": "Visual grid read needs a better fit before publication."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n48_b1",
+            "box": [
+              44,
+              182,
+              480,
+              678
+            ],
+            "angle": -1.1500000000000048,
+            "rows": 30,
+            "cols": 25,
+            "pitch_x": 15.77,
+            "pitch_y": 15.77,
+            "threshold": 0.471,
+            "uncertain": 250,
+            "fill": 0.608
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n49",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n49/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n49_b1",
+          "box": [
+            194,
+            364,
+            954,
+            1340
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 45,
+          "cols": 68,
+          "pitch_x": 11.18,
+          "pitch_y": 11.18,
+          "threshold": 0.447,
+          "uncertain": 630,
+          "fill": 0.607,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_49_p1"
+        },
+        {
+          "name": "n49_b2",
+          "box": [
+            194,
+            364,
+            954,
+            1340
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 42,
+          "cols": 68,
+          "pitch_x": 11.18,
+          "pitch_y": 11.18,
+          "threshold": 0.447,
+          "uncertain": 590,
+          "fill": 0.649,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_49_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n49_b1",
+            "box": [
+              44,
+              183,
+              478,
+              670
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 25,
+            "cols": 21,
+            "pitch_x": 19.45,
+            "pitch_y": 19.45,
+            "threshold": 0.443,
+            "uncertain": 209,
+            "fill": 0.537
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n50",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n50/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n50_b1",
+          "box": [
+            185,
+            350,
+            956,
+            1348
+          ],
+          "angle": -0.250000000000008,
+          "rows": 66,
+          "cols": 59,
+          "pitch_x": 13.05,
+          "pitch_y": 13.05,
+          "threshold": 0.486,
+          "uncertain": 1514,
+          "fill": 0.625,
+          "review_selected": false,
+          "review_note": "Visual grid read needs a better fit before publication."
+        },
+        {
+          "name": "n50_b2",
+          "box": [
+            185,
+            350,
+            956,
+            1348
+          ],
+          "angle": -0.250000000000008,
+          "rows": 7,
+          "cols": 59,
+          "pitch_x": 13.05,
+          "pitch_y": 13.05,
+          "threshold": 0.486,
+          "uncertain": 129,
+          "fill": 0.494,
+          "review_selected": false,
+          "review_note": "Visual grid read needs a better fit before publication."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n50_b1",
+            "box": [
+              45,
+              153,
+              478,
+              674
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 26,
+            "cols": 29,
+            "pitch_x": 13.86,
+            "pitch_y": 13.86,
+            "threshold": 0.596,
+            "uncertain": 313,
+            "fill": 0.58
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n51",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n51/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n51_b1",
+          "box": [
+            200,
+            367,
+            976,
+            1345
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 96,
+          "cols": 77,
+          "pitch_x": 10.16,
+          "pitch_y": 10.16,
+          "threshold": 0.451,
+          "uncertain": 1787,
+          "fill": 0.576,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_51_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n51_b1",
+            "box": [
+              47,
+              184,
+              488,
+              673
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 41,
+            "cols": 36,
+            "pitch_x": 12.12,
+            "pitch_y": 12.12,
+            "threshold": 0.478,
+            "uncertain": 513,
+            "fill": 0.582
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n52",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n52/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n52_b1",
+          "box": [
+            260,
+            362,
+            1036,
+            1362
+          ],
+          "angle": -0.40000000000000746,
+          "rows": 108,
+          "cols": 84,
+          "pitch_x": 9.32,
+          "pitch_y": 9.32,
+          "threshold": 0.576,
+          "uncertain": 2923,
+          "fill": 0.562,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_52_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n52_b1",
+            "box": [
+              130,
+              181,
+              518,
+              681
+            ],
+            "angle": -0.40000000000000746,
+            "rows": 24,
+            "cols": 18,
+            "pitch_x": 20.25,
+            "pitch_y": 20.25,
+            "threshold": 0.525,
+            "uncertain": 219,
+            "fill": 0.461
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n53",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n53/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n53_b1",
+          "box": [
+            198,
+            355,
+            986,
+            1349
+          ],
+          "angle": -0.800000000000006,
+          "rows": 157,
+          "cols": 123,
+          "pitch_x": 6.31,
+          "pitch_y": 6.31,
+          "threshold": 0.565,
+          "uncertain": 5839,
+          "fill": 0.482,
+          "review_selected": false,
+          "review_note": "Visual grid read needs a better fit before publication."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n53_b1",
+            "box": [
+              99,
+              157,
+              493,
+              676
+            ],
+            "angle": -0.800000000000006,
+            "rows": 12,
+            "cols": 27,
+            "pitch_x": 14.37,
+            "pitch_y": 14.37,
+            "threshold": 0.592,
+            "uncertain": 143,
+            "fill": 0.556
+          },
+          {
+            "name": "n53_b2",
+            "box": [
+              99,
+              157,
+              493,
+              676
+            ],
+            "angle": -0.800000000000006,
+            "rows": 15,
+            "cols": 26,
+            "pitch_x": 14.37,
+            "pitch_y": 14.37,
+            "threshold": 0.592,
+            "uncertain": 194,
+            "fill": 0.618
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n54",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n54/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n54_b1",
+          "box": [
+            237,
+            368,
+            1016,
+            1360
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 84,
+          "cols": 122,
+          "pitch_x": 6.36,
+          "pitch_y": 6.36,
+          "threshold": 0.545,
+          "uncertain": 3035,
+          "fill": 0.479,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_54_p1"
+        },
+        {
+          "name": "n54_b2",
+          "box": [
+            237,
+            368,
+            1016,
+            1360
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 70,
+          "cols": 122,
+          "pitch_x": 6.36,
+          "pitch_y": 6.36,
+          "threshold": 0.545,
+          "uncertain": 2068,
+          "fill": 0.504,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_54_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n55",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n55/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n55_b1",
+          "box": [
+            199,
+            366,
+            984,
+            1362
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 105,
+          "cols": 83,
+          "pitch_x": 9.45,
+          "pitch_y": 9.45,
+          "threshold": 0.588,
+          "uncertain": 2145,
+          "fill": 0.573,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_55_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n56",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n56/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n56_b1",
+          "box": [
+            243,
+            358,
+            1036,
+            1350
+          ],
+          "angle": -0.7000000000000064,
+          "rows": 74,
+          "cols": 58,
+          "pitch_x": 13.46,
+          "pitch_y": 13.46,
+          "threshold": 0.592,
+          "uncertain": 593,
+          "fill": 0.547,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_56_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n57",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n57/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n57_b1",
+          "box": [
+            202,
+            376,
+            985,
+            1373
+          ],
+          "angle": -0.800000000000006,
+          "rows": 131,
+          "cols": 101,
+          "pitch_x": 7.68,
+          "pitch_y": 7.68,
+          "threshold": 0.553,
+          "uncertain": 2376,
+          "fill": 0.445,
+          "review_selected": false,
+          "review_note": "Visual grid read needs a better fit before publication."
+        }
+      ],
+      "status": "no grid recovered on first pass",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n58",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n58/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n58_b1",
+          "box": [
+            196,
+            376,
+            978,
+            1372
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 84,
+          "cols": 83,
+          "pitch_x": 9.48,
+          "pitch_y": 9.48,
+          "threshold": 0.557,
+          "uncertain": 1611,
+          "fill": 0.547,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_58_p1"
+        },
+        {
+          "name": "n58_b2",
+          "box": [
+            196,
+            376,
+            978,
+            1372
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 19,
+          "cols": 83,
+          "pitch_x": 9.48,
+          "pitch_y": 9.48,
+          "threshold": 0.557,
+          "uncertain": 349,
+          "fill": 0.548,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_58_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n58_b1",
+            "box": [
+              44,
+              163,
+              489,
+              686
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 32,
+            "cols": 30,
+            "pitch_x": 14.11,
+            "pitch_y": 14.11,
+            "threshold": 0.565,
+            "uncertain": 311,
+            "fill": 0.533
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n59",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n59/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n59_b1",
+          "box": [
+            199,
+            370,
+            979,
+            1364
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 111,
+          "cols": 85,
+          "pitch_x": 9.06,
+          "pitch_y": 9.06,
+          "threshold": 0.569,
+          "uncertain": 2852,
+          "fill": 0.579,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_59_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n60",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n60/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n60_b1",
+          "box": [
+            205,
+            364,
+            994,
+            1364
+          ],
+          "angle": -0.800000000000006,
+          "rows": 4,
+          "cols": 92,
+          "pitch_x": 8.64,
+          "pitch_y": 8.64,
+          "threshold": 0.545,
+          "uncertain": 105,
+          "fill": 0.543,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        },
+        {
+          "name": "n60_b2",
+          "box": [
+            205,
+            364,
+            994,
+            1364
+          ],
+          "angle": -0.800000000000006,
+          "rows": 112,
+          "cols": 92,
+          "pitch_x": 8.64,
+          "pitch_y": 8.64,
+          "threshold": 0.545,
+          "uncertain": 2670,
+          "fill": 0.58,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_60_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n60_b1",
+            "box": [
+              103,
+              157,
+              497,
+              682
+            ],
+            "angle": -0.800000000000006,
+            "rows": 9,
+            "cols": 23,
+            "pitch_x": 15.72,
+            "pitch_y": 15.72,
+            "threshold": 0.514,
+            "uncertain": 102,
+            "fill": 0.483
+          },
+          {
+            "name": "n60_b2",
+            "box": [
+              103,
+              157,
+              497,
+              682
+            ],
+            "angle": -0.800000000000006,
+            "rows": 13,
+            "cols": 25,
+            "pitch_x": 15.72,
+            "pitch_y": 15.72,
+            "threshold": 0.514,
+            "uncertain": 179,
+            "fill": 0.465
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n61",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n61/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n61_b1",
+          "box": [
+            202,
+            365,
+            981,
+            1365
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 121,
+          "cols": 93,
+          "pitch_x": 8.29,
+          "pitch_y": 8.29,
+          "threshold": 0.522,
+          "uncertain": 3247,
+          "fill": 0.526,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_61_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n61_b1",
+            "box": [
+              46,
+              160,
+              490,
+              682
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 27,
+            "cols": 25,
+            "pitch_x": 16.37,
+            "pitch_y": 16.37,
+            "threshold": 0.608,
+            "uncertain": 253,
+            "fill": 0.557
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n62",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n62/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n62_b1",
+          "box": [
+            192,
+            355,
+            975,
+            1340
+          ],
+          "angle": -0.6500000000000066,
+          "rows": 9,
+          "cols": 87,
+          "pitch_x": 8.93,
+          "pitch_y": 8.93,
+          "threshold": 0.561,
+          "uncertain": 208,
+          "fill": 0.619,
+          "review_selected": false,
+          "review_note": "Small output or coarse grid fit; needs another read."
+        },
+        {
+          "name": "n62_b2",
+          "box": [
+            192,
+            355,
+            975,
+            1340
+          ],
+          "angle": -0.6500000000000066,
+          "rows": 73,
+          "cols": 87,
+          "pitch_x": 8.93,
+          "pitch_y": 8.93,
+          "threshold": 0.561,
+          "uncertain": 1637,
+          "fill": 0.552,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_62_p2"
+        },
+        {
+          "name": "n62_b3",
+          "box": [
+            192,
+            355,
+            975,
+            1340
+          ],
+          "angle": -0.6500000000000066,
+          "rows": 21,
+          "cols": 87,
+          "pitch_x": 8.93,
+          "pitch_y": 8.93,
+          "threshold": 0.561,
+          "uncertain": 368,
+          "fill": 0.482,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_62_p3"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n63",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n63/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n63_b1",
+          "box": [
+            193,
+            357,
+            973,
+            1347
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 99,
+          "cols": 86,
+          "pitch_x": 8.99,
+          "pitch_y": 8.99,
+          "threshold": 0.549,
+          "uncertain": 2510,
+          "fill": 0.563,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_63_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "no automatic grid",
+        "candidates": [],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n64",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n64/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n64_b1",
+          "box": [
+            209,
+            353,
+            987,
+            1349
+          ],
+          "angle": -0.6500000000000066,
+          "rows": 105,
+          "cols": 84,
+          "pitch_x": 9.21,
+          "pitch_y": 9.21,
+          "threshold": 0.576,
+          "uncertain": 2507,
+          "fill": 0.588,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_64_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n64_b1",
+            "box": [
+              105,
+              156,
+              494,
+              674
+            ],
+            "angle": -0.7000000000000064,
+            "rows": 8,
+            "cols": 26,
+            "pitch_x": 14.02,
+            "pitch_y": 14.02,
+            "threshold": 0.553,
+            "uncertain": 66,
+            "fill": 0.606
+          },
+          {
+            "name": "n64_b2",
+            "box": [
+              105,
+              156,
+              494,
+              674
+            ],
+            "angle": -0.7000000000000064,
+            "rows": 23,
+            "cols": 27,
+            "pitch_x": 14.02,
+            "pitch_y": 14.02,
+            "threshold": 0.553,
+            "uncertain": 257,
+            "fill": 0.522
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n65",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n65/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1241,
+        1754
+      ],
+      "candidates": [
+        {
+          "name": "n65_b1",
+          "box": [
+            209,
+            358,
+            992,
+            1355
+          ],
+          "angle": -0.6500000000000066,
+          "rows": 104,
+          "cols": 84,
+          "pitch_x": 9.29,
+          "pitch_y": 9.29,
+          "threshold": 0.557,
+          "uncertain": 2194,
+          "fill": 0.591,
+          "review_selected": true,
+          "review_note": "Page or band-level reading; separate motifs and check grid fit before matching.",
+          "grid_id": "vinciolo1603_65_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "scale4_attempt": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n65_b1",
+            "box": [
+              105,
+              160,
+              496,
+              678
+            ],
+            "angle": -0.6500000000000066,
+            "rows": 24,
+            "cols": 22,
+            "pitch_x": 17.84,
+            "pitch_y": 17.84,
+            "threshold": 0.51,
+            "uncertain": 184,
+            "fill": 0.483
+          }
+        ],
+        "scan_dimensions": [
+          621,
+          877
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n66",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n66/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [
+        {
+          "name": "n66_b1",
+          "box": [
+            106,
+            157,
+            480,
+            674
+          ],
+          "angle": -0.8500000000000059,
+          "rows": 13,
+          "cols": 14,
+          "pitch_x": 26.28,
+          "pitch_y": 26.28,
+          "threshold": 0.549,
+          "uncertain": 49,
+          "fill": 0.555
+        }
+      ],
+      "status": "candidate",
+      "review_note": "Outline or mixed marks over grid; review before binary extraction.",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n67",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n67/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "review_note": "Outline or mixed marks over grid; review before binary extraction.",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n68",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n68/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [
+        {
+          "name": "n68_b1",
+          "box": [
+            112,
+            166,
+            485,
+            680
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 12,
+          "cols": 12,
+          "pitch_x": 31.97,
+          "pitch_y": 31.97,
+          "threshold": 0.573,
+          "uncertain": 54,
+          "fill": 0.632
+        }
+      ],
+      "status": "candidate",
+      "review_note": "Outline or mixed marks over grid; review before binary extraction.",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n69",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n69/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [
+        {
+          "name": "n69_b1",
+          "box": [
+            103,
+            161,
+            491,
+            696
+          ],
+          "angle": -0.8500000000000059,
+          "rows": 27,
+          "cols": 28,
+          "pitch_x": 13.15,
+          "pitch_y": 13.15,
+          "threshold": 0.443,
+          "uncertain": 330,
+          "fill": 0.394
+        }
+      ],
+      "status": "candidate",
+      "review_note": "Outline or mixed marks over grid; review before binary extraction.",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n70",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n70/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [
+        {
+          "name": "n70_b1",
+          "box": [
+            45,
+            160,
+            485,
+            699
+          ],
+          "angle": 0.5499999999999892,
+          "rows": 19,
+          "cols": 26,
+          "pitch_x": 16.61,
+          "pitch_y": 16.61,
+          "threshold": 0.592,
+          "uncertain": 88,
+          "fill": 0.702
+        },
+        {
+          "name": "n70_b2",
+          "box": [
+            45,
+            160,
+            485,
+            699
+          ],
+          "angle": 0.5499999999999892,
+          "rows": 6,
+          "cols": 25,
+          "pitch_x": 16.61,
+          "pitch_y": 16.61,
+          "threshold": 0.592,
+          "uncertain": 53,
+          "fill": 0.493
+        }
+      ],
+      "status": "candidate",
+      "review_note": "Outline or mixed marks over grid; review before binary extraction.",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n71",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n71/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [
+        {
+          "name": "n71_b1",
+          "box": [
+            113,
+            161,
+            440,
+            663
+          ],
+          "angle": 0.599999999999989,
+          "rows": 17,
+          "cols": 32,
+          "pitch_x": 10.44,
+          "pitch_y": 10.44,
+          "threshold": 0.659,
+          "uncertain": 140,
+          "fill": 0.371
+        },
+        {
+          "name": "n71_b2",
+          "box": [
+            113,
+            161,
+            440,
+            663
+          ],
+          "angle": 0.599999999999989,
+          "rows": 31,
+          "cols": 32,
+          "pitch_x": 10.44,
+          "pitch_y": 10.44,
+          "threshold": 0.659,
+          "uncertain": 309,
+          "fill": 0.377
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n72",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n72/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [
+        {
+          "name": "n72_b1",
+          "box": [
+            171,
+            167,
+            469,
+            663
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 6,
+          "cols": 14,
+          "pitch_x": 18.0,
+          "pitch_y": 18.0,
+          "threshold": 0.686,
+          "uncertain": 10,
+          "fill": 0.786
+        },
+        {
+          "name": "n72_b2",
+          "box": [
+            171,
+            167,
+            469,
+            663
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 4,
+          "cols": 16,
+          "pitch_x": 18.0,
+          "pitch_y": 18.0,
+          "threshold": 0.686,
+          "uncertain": 4,
+          "fill": 0.828
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n73",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n73/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [
+        {
+          "name": "n73_b1",
+          "box": [
+            112,
+            187,
+            383,
+            661
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 4,
+          "cols": 15,
+          "pitch_x": 17.81,
+          "pitch_y": 17.81,
+          "threshold": 0.694,
+          "uncertain": 8,
+          "fill": 0.833
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n74",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n74/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [
+        {
+          "name": "n74_b1",
+          "box": [
+            167,
+            182,
+            465,
+            660
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 5,
+          "cols": 14,
+          "pitch_x": 17.93,
+          "pitch_y": 17.93,
+          "threshold": 0.69,
+          "uncertain": 16,
+          "fill": 0.757
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n75",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n75/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        621,
+        877
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n76",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1603SecondesMET/page/n76/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        638,
+        826
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Les Secondes Oeuvres, et Subtiles Inventions De Lingerie du Seigneur Federic de Vinciolo Venitien (1603)
+
+The [draft TXT gallery](https://hideftextiles.github.io/sjonabok-data-vinciolo1603/) contains 41 draft grids from 36 pages. The first-pass report covers all 77 scan pages. Candidate grid fit and motif boundaries still need review.
+
+Federico de Vinciolo’s Secondes Oeuvres is a distinct work from the 1588 Les Singuliers. This pass covers visibly counted designs. Archive leaf numbers refer to the digital scan and may combine more than one original page.
+
+[Scan and copy IDs](books/scans.csv) identify each physical copy and its scan. [Chart source links](books/chart_sources.csv) attach readings to the source page. Future scans of this edition can be added to the same tables using a different scan ID.
+
+We read the [Internet Archive scan](https://archive.org/details/Vinciolo1603SecondesMET) through its page download endpoint, requesting scale 2 for selected chart readings. The [coverage ledger](metadata/coverage.json) records actual resolutions, exclusions and reader results. The [Sjónabók woodcut reader](https://github.com/HiDefTextiles/Sjonabok/tree/b01139c3b76e56953350c69b91016346e196ed89/books/woodcut.py) produced counted-grid candidates. The chart ledger identifies the layout per grid.
+
+[Edition candidates](books/edition_candidates.csv) lists the 1603 Met folios cited in *Vinciolo—36 Years*. Folio and cell-level matching remain to be reviewed. The [1588 dataset](https://github.com/HiDefTextiles/sjonabok-data-vinciolo1588) covers a separate work.
+
+Public-domain designs. Met Open Access source scans (CC0), linked here. [Holding institution record](https://www.metmuseum.org/art/collection/search/358421).
