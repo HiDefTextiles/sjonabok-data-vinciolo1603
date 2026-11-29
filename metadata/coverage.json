@@ -633,7 +633,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_13_p1",
+          "panel": "P10 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n13/mode/1up",
+          "parent_fit": {
+            "name": "n13_inverse",
+            "box": [
+              105,
+              304,
+              990,
+              1366
+            ],
+            "angle": -0.55,
+            "rows": 115,
+            "cols": 93,
+            "pitch_x": 9.486,
+            "pitch_y": 9.076,
+            "uncertain": 632,
+            "fill": 0.426,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            9,
+            4,
+            93,
+            113
+          ],
+          "rows": 109,
+          "cols": 84
+        }
+      ]
     },
     {
       "page": "n14",
@@ -693,7 +730,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_14_p2",
+          "panel": "P14 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n14/mode/1up",
+          "parent_fit": {
+            "name": "n14_inverse",
+            "box": [
+              200,
+              314,
+              986,
+              1400
+            ],
+            "angle": -0.35,
+            "rows": 171,
+            "cols": 121,
+            "pitch_x": 6.344,
+            "pitch_y": 6.334,
+            "uncertain": 801,
+            "fill": 0.598,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            0,
+            0,
+            121,
+            171
+          ],
+          "rows": 171,
+          "cols": 121
+        }
+      ]
     },
     {
       "page": "n15",
@@ -735,7 +809,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_15_p2",
+          "panel": "P12 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n15/mode/1up",
+          "parent_fit": {
+            "name": "n15_inverse",
+            "box": [
+              215,
+              368,
+              1008,
+              1362
+            ],
+            "angle": -0.35,
+            "rows": 156,
+            "cols": 126,
+            "pitch_x": 6.29,
+            "pitch_y": 6.37,
+            "uncertain": 782,
+            "fill": 0.57,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            5,
+            0,
+            126,
+            155
+          ],
+          "rows": 155,
+          "cols": 121
+        }
+      ]
     },
     {
       "page": "n16",
@@ -796,7 +907,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_16_p1",
+          "panel": "P13 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n16/mode/1up",
+          "parent_fit": {
+            "name": "n16_inverse",
+            "box": [
+              218,
+              320,
+              969,
+              1377
+            ],
+            "angle": -0.2,
+            "rows": 167,
+            "cols": 122,
+            "pitch_x": 6.111,
+            "pitch_y": 6.301,
+            "uncertain": 994,
+            "fill": 0.596,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            2,
+            7,
+            122,
+            162
+          ],
+          "rows": 155,
+          "cols": 120
+        }
+      ]
     },
     {
       "page": "n17",
@@ -915,7 +1063,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_18_p1",
+          "panel": "M01 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n18/mode/1up",
+          "parent_fit": {
+            "name": "n18_inverse",
+            "box": [
+              97,
+              334,
+              974,
+              1408
+            ],
+            "angle": -0.15,
+            "rows": 117,
+            "cols": 92,
+            "pitch_x": 9.522,
+            "pitch_y": 9.092,
+            "uncertain": 541,
+            "fill": 0.426,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            29,
+            21,
+            72,
+            91
+          ],
+          "rows": 70,
+          "cols": 43
+        }
+      ]
     },
     {
       "page": "n19",
@@ -1156,7 +1341,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_22_p2",
+          "panel": "S04 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n22/mode/1up",
+          "parent_fit": {
+            "name": "n22_inverse",
+            "box": [
+              203,
+              360,
+              984,
+              1405
+            ],
+            "angle": 0.85,
+            "rows": 129,
+            "cols": 88,
+            "pitch_x": 8.911,
+            "pitch_y": 8.061,
+            "uncertain": 903,
+            "fill": 0.401,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            7,
+            25,
+            82,
+            100
+          ],
+          "rows": 75,
+          "cols": 75
+        }
+      ]
     },
     {
       "page": "n23",
@@ -1278,7 +1500,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_24_p2",
+          "panel": "S05 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n24/mode/1up",
+          "parent_fit": {
+            "name": "n24_inverse",
+            "box": [
+              210,
+              313,
+              997,
+              1349
+            ],
+            "angle": -0.35,
+            "rows": 127,
+            "cols": 89,
+            "pitch_x": 8.947,
+            "pitch_y": 8.197,
+            "uncertain": 1137,
+            "fill": 0.464,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            7,
+            30,
+            82,
+            105
+          ],
+          "rows": 75,
+          "cols": 75
+        }
+      ]
     },
     {
       "page": "n25",
@@ -1338,7 +1597,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_25_p2",
+          "panel": "S10 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n25/mode/1up",
+          "parent_fit": {
+            "name": "n25_inverse",
+            "box": [
+              101,
+              362,
+              983,
+              1356
+            ],
+            "angle": -0.0,
+            "rows": 109,
+            "cols": 94,
+            "pitch_x": 9.252,
+            "pitch_y": 9.022,
+            "uncertain": 456,
+            "fill": 0.385,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            21,
+            22,
+            84,
+            85
+          ],
+          "rows": 63,
+          "cols": 63
+        }
+      ]
     },
     {
       "page": "n26",
@@ -1397,7 +1693,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_26_p1",
+          "panel": "S09 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n26/mode/1up",
+          "parent_fit": {
+            "name": "n26_inverse",
+            "box": [
+              200,
+              369,
+              983,
+              1349
+            ],
+            "angle": -0.0,
+            "rows": 107,
+            "cols": 83,
+            "pitch_x": 9.362,
+            "pitch_y": 9.462,
+            "uncertain": 618,
+            "fill": 0.394,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            11,
+            24,
+            72,
+            84
+          ],
+          "rows": 60,
+          "cols": 61
+        }
+      ]
     },
     {
       "page": "n27",
@@ -1550,7 +1883,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_28_p1",
+          "panel": "S43 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n28/mode/1up",
+          "parent_fit": {
+            "name": "n28_inverse",
+            "box": [
+              100,
+              362,
+              968,
+              1368
+            ],
+            "angle": -0.45,
+            "rows": 109,
+            "cols": 93,
+            "pitch_x": 9.343,
+            "pitch_y": 9.063,
+            "uncertain": 379,
+            "fill": 0.447,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            29,
+            5,
+            74,
+            50
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n29",
@@ -1609,7 +1979,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_29_p1",
+          "panel": "S46 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n29/mode/1up",
+          "parent_fit": {
+            "name": "n29_inverse",
+            "box": [
+              210,
+              359,
+              989,
+              1351
+            ],
+            "angle": -0.6,
+            "rows": 109,
+            "cols": 83,
+            "pitch_x": 9.375,
+            "pitch_y": 9.025,
+            "uncertain": 365,
+            "fill": 0.457,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            19,
+            4,
+            64,
+            49
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n30",
@@ -1668,7 +2075,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_30_p1",
+          "panel": "S23 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n30/mode/1up",
+          "parent_fit": {
+            "name": "n30_inverse",
+            "box": [
+              195,
+              351,
+              971,
+              1347
+            ],
+            "angle": -0.55,
+            "rows": 109,
+            "cols": 84,
+            "pitch_x": 9.305,
+            "pitch_y": 8.925,
+            "uncertain": 460,
+            "fill": 0.406,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            11,
+            63,
+            56,
+            108
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n31",
@@ -1727,7 +2171,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_31_p1",
+          "panel": "S52 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n31/mode/1up",
+          "parent_fit": {
+            "name": "n31_inverse",
+            "box": [
+              100,
+              352,
+              966,
+              1357
+            ],
+            "angle": -0.85,
+            "rows": 109,
+            "cols": 93,
+            "pitch_x": 9.29,
+            "pitch_y": 8.98,
+            "uncertain": 388,
+            "fill": 0.43,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            29,
+            6,
+            74,
+            51
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n32",
@@ -1803,7 +2284,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_32_p1",
+          "panel": "S28 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n32/mode/1up",
+          "parent_fit": {
+            "name": "n32_inverse",
+            "box": [
+              103,
+              353,
+              972,
+              1352
+            ],
+            "angle": -0.0,
+            "rows": 109,
+            "cols": 94,
+            "pitch_x": 9.309,
+            "pitch_y": 9.029,
+            "uncertain": 657,
+            "fill": 0.469,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            28,
+            13,
+            73,
+            58
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n33",
@@ -1862,7 +2380,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_33_p1",
+          "panel": "S24 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n33/mode/1up",
+          "parent_fit": {
+            "name": "n33_inverse",
+            "box": [
+              215,
+              353,
+              982,
+              1383
+            ],
+            "angle": -0.65,
+            "rows": 113,
+            "cols": 83,
+            "pitch_x": 9.245,
+            "pitch_y": 8.975,
+            "uncertain": 507,
+            "fill": 0.466,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            20,
+            50,
+            65,
+            95
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n34",
@@ -1921,7 +2476,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_34_p1",
+          "panel": "S32 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n34/mode/1up",
+          "parent_fit": {
+            "name": "n34_inverse",
+            "box": [
+              206,
+              370,
+              984,
+              1355
+            ],
+            "angle": -0.0,
+            "rows": 107,
+            "cols": 83,
+            "pitch_x": 9.416,
+            "pitch_y": 9.016,
+            "uncertain": 259,
+            "fill": 0.451,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            22,
+            4,
+            67,
+            49
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n35",
@@ -2000,7 +2592,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_35_p1",
+          "panel": "S34 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n35/mode/1up",
+          "parent_fit": {
+            "name": "n35_inverse",
+            "box": [
+              203,
+              321,
+              988,
+              1353
+            ],
+            "angle": 0.35,
+            "rows": 114,
+            "cols": 85,
+            "pitch_x": 9.25,
+            "pitch_y": 8.94,
+            "uncertain": 415,
+            "fill": 0.453,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            19,
+            10,
+            64,
+            55
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n36",
@@ -2042,7 +2671,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_36_p2",
+          "panel": "S39 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n36/mode/1up",
+          "parent_fit": {
+            "name": "n36_inverse",
+            "box": [
+              100,
+              358,
+              979,
+              1359
+            ],
+            "angle": -0.85,
+            "rows": 108,
+            "cols": 93,
+            "pitch_x": 9.433,
+            "pitch_y": 9.363,
+            "uncertain": 401,
+            "fill": 0.437,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            29,
+            5,
+            74,
+            50
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n37",
@@ -2120,7 +2786,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_37_p1",
+          "panel": "S26 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n37/mode/1up",
+          "parent_fit": {
+            "name": "n37_inverse",
+            "box": [
+              200,
+              360,
+              974,
+              1352
+            ],
+            "angle": -0.0,
+            "rows": 109,
+            "cols": 83,
+            "pitch_x": 9.113,
+            "pitch_y": 8.963,
+            "uncertain": 514,
+            "fill": 0.411,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            19,
+            59,
+            64,
+            104
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n38",
@@ -2179,7 +2882,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_38_p1",
+          "panel": "S27 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n38/mode/1up",
+          "parent_fit": {
+            "name": "n38_inverse",
+            "box": [
+              102,
+              370,
+              981,
+              1352
+            ],
+            "angle": -0.6,
+            "rows": 108,
+            "cols": 93,
+            "pitch_x": 9.402,
+            "pitch_y": 8.952,
+            "uncertain": 584,
+            "fill": 0.447,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            30,
+            57,
+            75,
+            102
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n39",
@@ -2239,7 +2979,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_39_p2",
+          "panel": "S29 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n39/mode/1up",
+          "parent_fit": {
+            "name": "n39_inverse",
+            "box": [
+              99,
+              356,
+              966,
+              1360
+            ],
+            "angle": -0.0,
+            "rows": 112,
+            "cols": 94,
+            "pitch_x": 9.238,
+            "pitch_y": 8.868,
+            "uncertain": 619,
+            "fill": 0.453,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            30,
+            51,
+            75,
+            96
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n40",
@@ -2281,7 +3058,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_40_p2",
+          "panel": "S44 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n40/mode/1up",
+          "parent_fit": {
+            "name": "n40_inverse",
+            "box": [
+              195,
+              357,
+              972,
+              1341
+            ],
+            "angle": -1.15,
+            "rows": 108,
+            "cols": 83,
+            "pitch_x": 9.329,
+            "pitch_y": 8.979,
+            "uncertain": 185,
+            "fill": 0.423,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            19,
+            59,
+            64,
+            104
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n41",
@@ -2340,7 +3154,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_41_p1",
+          "panel": "S48 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n41/mode/1up",
+          "parent_fit": {
+            "name": "n41_inverse",
+            "box": [
+              207,
+              359,
+              974,
+              1383
+            ],
+            "angle": -0.65,
+            "rows": 111,
+            "cols": 82,
+            "pitch_x": 9.367,
+            "pitch_y": 9.017,
+            "uncertain": 597,
+            "fill": 0.431,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            19,
+            2,
+            64,
+            47
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n42",
@@ -2399,7 +3250,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_42_p1",
+          "panel": "S36 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n42/mode/1up",
+          "parent_fit": {
+            "name": "n42_inverse",
+            "box": [
+              97,
+              337,
+              987,
+              1363
+            ],
+            "angle": -2.0,
+            "rows": 112,
+            "cols": 96,
+            "pitch_x": 9.374,
+            "pitch_y": 8.984,
+            "uncertain": 566,
+            "fill": 0.482,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            31,
+            4,
+            76,
+            49
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n43",
@@ -2459,7 +3347,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_43_p2",
+          "panel": "S35 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n43/mode/1up",
+          "parent_fit": {
+            "name": "n43_inverse",
+            "box": [
+              96,
+              335,
+              957,
+              1362
+            ],
+            "angle": 0.3,
+            "rows": 113,
+            "cols": 92,
+            "pitch_x": 9.313,
+            "pitch_y": 8.963,
+            "uncertain": 411,
+            "fill": 0.444,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            26,
+            8,
+            71,
+            53
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n44",
@@ -3167,7 +4092,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_53_p1",
+          "panel": "P01 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n53/mode/1up",
+          "parent_fit": {
+            "name": "n53_inverse",
+            "box": [
+              198,
+              355,
+              988,
+              1357
+            ],
+            "angle": -0.75,
+            "rows": 156,
+            "cols": 123,
+            "pitch_x": 6.315,
+            "pitch_y": 6.455,
+            "uncertain": 1590,
+            "fill": 0.437,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            0,
+            9,
+            121,
+            71
+          ],
+          "rows": 62,
+          "cols": 121
+        }
+      ]
     },
     {
       "page": "n54",
@@ -3229,7 +4191,44 @@
           877
         ]
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1603_54_p3",
+          "panel": "A11 motif",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n54/mode/1up",
+          "parent_fit": {
+            "name": "n54_inverse",
+            "box": [
+              237,
+              368,
+              1019,
+              1359
+            ],
+            "angle": -0.5,
+            "rows": 153,
+            "cols": 123,
+            "pitch_x": 6.366,
+            "pitch_y": 6.556,
+            "uncertain": 1575,
+            "fill": 0.409,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            1,
+            14,
+            122,
+            72
+          ],
+          "rows": 58,
+          "cols": 121
+        }
+      ]
     },
     {
       "page": "n55",
