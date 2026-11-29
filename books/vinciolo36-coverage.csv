@@ -172,38 +172,38 @@ S14,search indexed scan,,,1587 BNF: R i j lower rt | 1587 EEBO/BL: R i j lower r
 S15,search indexed scan,,,1587 EEBO/BL: S i j | 1588 BNF: P | 1588 Harv: P | 1588 MET: P | 1589 Harv: Q | 1589 Clark: q | 1603 Harv: Q | 1605 EEBO/Bod: F 4 | 1606/1909: P i j | 1612 Harv: P iii j,https://archive.org/details/Vinciolo36Years3/page/n89/mode/1up
 S16,draft match,1587 BNF | 1588 MET,https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n122/mode/1up | https://archive.org/details/Vinciolo1588SinguliersMET/page/n59/mode/1up,1587 BNF: P i j | 1587 EEBO/BL: P i j | 1588 BNF: N i j | 1588 Harv: N i j | 1588 MET: N iii j v | 1589 Harv: O ii j | 1589 Clark: o i j | 1591 EEBO/Harv: O 2 | 1598 Harv: N iii j | 1603 Harv: N 2 | 1606/1909: M ii j | 1612 Harv: M ii j,https://archive.org/details/Vinciolo36Years3/page/n89/mode/1up
 S17,draft match,1588 MET,https://archive.org/details/Vinciolo1588SinguliersMET/page/n66/mode/1up,1587 EEBO/BL: S | 1588 BNF: O iii j v | 1588 Harv: O iii j v | 1588 MET: O iii j v | 1589 Harv: P iii j v | 1589 Clark: p iii j v | 1598 Harv: O | 1603 Harv: P 4 v | 1606/1909: O | 1612 Harv: O,https://archive.org/details/Vinciolo36Years3/page/n89/mode/1up
-S18,search indexed scan,,,1603 MET: G iii j top,https://archive.org/details/Vinciolo36Years3/page/n90/mode/1up
+S18,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n30/mode/1up,1603 MET: G iii j top,https://archive.org/details/Vinciolo36Years3/page/n90/mode/1up
 S19,draft match,1587 BNF | 1588 MET,https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n126/mode/1up | https://archive.org/details/Vinciolo1588SinguliersMET/page/n58/mode/1up,1587 BNF: P iii j | 1587 EEBO/BL: P iii j | 1588 BNF: N i j v | 1588 Harv: N ij vv | 1588 MET: N ii j | 1589 Harv: O v | 1589 Clark: o v | 1591 EEBO/Harv: O 4 | 1598 Harv: N iii j | 1603 Harv: N 3 v,https://archive.org/details/Vinciolo36Years3/page/n90/mode/1up
-S20,search indexed scan,,,1603 MET: K ii j lower,https://archive.org/details/Vinciolo36Years3/page/n90/mode/1up
+S20,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n41/mode/1up,1603 MET: K ii j lower,https://archive.org/details/Vinciolo36Years3/page/n90/mode/1up
 S21,draft match,1587 BNF | 1588 MET,https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n120/mode/1up | https://archive.org/details/Vinciolo1588SinguliersMET/page/n58/mode/1up,1587 BNF: P | 1587 EEBO/BL: P | 1588 BNF: N iii j | 1588 MET: N ii j v | 1589 Harv: O ii j | 1589 Clark: o ii j | 1591 EEBO/Harv: O | 1598 Harv: N ii j | 1603 Harv: P 4 | 1606/1909: M iii j | 1612 Harv: M iii j,https://archive.org/details/Vinciolo36Years3/page/n90/mode/1up
 S22,draft match,1587 BNF | 1588 MET,https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n124/mode/1up | https://archive.org/details/Vinciolo1588SinguliersMET/page/n59/mode/1up,,
 S23,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n30/mode/1up,1603 MET: G iii j lower,https://archive.org/details/Vinciolo36Years3/page/n91/mode/1up
 S24,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n33/mode/1up,1603 MET: H ii j lower,https://archive.org/details/Vinciolo36Years3/page/n91/mode/1up
-S25,search indexed scan,,,1603 MET: H ii j top,https://archive.org/details/Vinciolo36Years3/page/n91/mode/1up
+S25,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n33/mode/1up,1603 MET: H ii j top,https://archive.org/details/Vinciolo36Years3/page/n91/mode/1up
 S26,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n37/mode/1up,1603 MET: I ii j lower,https://archive.org/details/Vinciolo36Years3/page/n91/mode/1up
 S27,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n38/mode/1up,1603 MET: I iii j lower,https://archive.org/details/Vinciolo36Years3/page/n92/mode/1up
 S28,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n32/mode/1up,1603 MET: H i j top,https://archive.org/details/Vinciolo36Years3/page/n92/mode/1up
 S29,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n39/mode/1up,1603 MET: K lower,https://archive.org/details/Vinciolo36Years3/page/n92/mode/1up
 S30,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n39/mode/1up,1603 MET: K top,https://archive.org/details/Vinciolo36Years3/page/n92/mode/1up
-S31,search indexed scan,,,1603 MET: H lower,https://archive.org/details/Vinciolo36Years3/page/n92/mode/1up
+S31,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n31/mode/1up,1603 MET: H lower,https://archive.org/details/Vinciolo36Years3/page/n92/mode/1up
 S32,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n34/mode/1up,1603 MET: H iii j top,https://archive.org/details/Vinciolo36Years3/page/n93/mode/1up
-S33,search indexed scan,,,1603 MET: L lower,https://archive.org/details/Vinciolo36Years3/page/n93/mode/1up
+S33,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n43/mode/1up,1603 MET: L lower,https://archive.org/details/Vinciolo36Years3/page/n93/mode/1up
 S34,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n35/mode/1up,1603 MET: I top,https://archive.org/details/Vinciolo36Years3/page/n93/mode/1up
 S35,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n43/mode/1up,1603 MET: L top,https://archive.org/details/Vinciolo36Years3/page/n93/mode/1up
 S36,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n42/mode/1up,1603 MET: K iii j top,https://archive.org/details/Vinciolo36Years3/page/n93/mode/1up
 S37,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n37/mode/1up,1603 MET: I ii j top,https://archive.org/details/Vinciolo36Years3/page/n94/mode/1up
 S38,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n35/mode/1up,1603 MET: I lower,https://archive.org/details/Vinciolo36Years3/page/n94/mode/1up
 S39,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n36/mode/1up,1603 MET: I i j top,https://archive.org/details/Vinciolo36Years3/page/n94/mode/1up
-S40,search indexed scan,,,1603 MET: H i j lower,https://archive.org/details/Vinciolo36Years3/page/n94/mode/1up
-S41,search indexed scan,,,1603 MET: G ii j lower,https://archive.org/details/Vinciolo36Years3/page/n94/mode/1up
-S42,search indexed scan,,,1603 MET: I i j lower,https://archive.org/details/Vinciolo36Years3/page/n95/mode/1up
+S40,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n32/mode/1up,1603 MET: H i j lower,https://archive.org/details/Vinciolo36Years3/page/n94/mode/1up
+S41,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n29/mode/1up,1603 MET: G ii j lower,https://archive.org/details/Vinciolo36Years3/page/n94/mode/1up
+S42,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n36/mode/1up,1603 MET: I i j lower,https://archive.org/details/Vinciolo36Years3/page/n95/mode/1up
 S43,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n28/mode/1up,1603 MET: G i j top,https://archive.org/details/Vinciolo36Years3/page/n95/mode/1up
 S44,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n40/mode/1up,1603 Harv: K i j lower,https://archive.org/details/Vinciolo36Years3/page/n95/mode/1up
 S45,search indexed scan,,,1603 MET: G i j lower,https://archive.org/details/Vinciolo36Years3/page/n95/mode/1up
 S46,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n29/mode/1up,1603 MET: G ii j top,https://archive.org/details/Vinciolo36Years3/page/n95/mode/1up
-S47,search indexed scan,,,1603 MET: K iii j lower,https://archive.org/details/Vinciolo36Years3/page/n96/mode/1up
+S47,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n42/mode/1up,1603 MET: K iii j lower,https://archive.org/details/Vinciolo36Years3/page/n96/mode/1up
 S48,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n41/mode/1up,1603 MET: K ii j top,https://archive.org/details/Vinciolo36Years3/page/n96/mode/1up
-S49,search indexed scan,,,1603 MET: K i j top,https://archive.org/details/Vinciolo36Years3/page/n96/mode/1up
+S49,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n40/mode/1up,1603 MET: K i j top,https://archive.org/details/Vinciolo36Years3/page/n96/mode/1up
 S50,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n34/mode/1up,1603 MET: H iii j lower,https://archive.org/details/Vinciolo36Years3/page/n96/mode/1up
 S51,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n38/mode/1up,1603 MET: I iii j top,https://archive.org/details/Vinciolo36Years3/page/n96/mode/1up
 S52,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n31/mode/1up,1603 MET: H top,https://archive.org/details/Vinciolo36Years3/page/n97/mode/1up
