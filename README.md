@@ -1,6 +1,6 @@
 # Les Secondes Oeuvres, et Subtiles Inventions De Lingerie du Seigneur Federic de Vinciolo Venitien (1603)
 
-The [draft TXT gallery](https://hideftextiles.github.io/sjonabok-data-vinciolo1603/) contains 68 draft grids from 36 pages. The first-pass report covers all 77 scan pages. Candidate grid fit and motif boundaries still need review.
+The [draft TXT gallery](https://hideftextiles.github.io/sjonabok-data-vinciolo1603/) contains 74 draft grids from 36 pages. The first-pass report covers all 77 scan pages. Candidate grid fit and motif boundaries still need review.
 
 Federico de Vinciolo’s Secondes Oeuvres is a distinct work from the 1588 Les Singuliers. This pass covers visibly counted designs. Archive leaf numbers refer to the digital scan and may combine more than one original page.
 
@@ -12,9 +12,15 @@ We read the [Internet Archive scan](https://archive.org/details/Vinciolo1603Seco
 
 Public-domain designs. Met Open Access source scans (CC0), linked here. [Holding institution record](https://www.metmuseum.org/art/collection/search/358421).
 
-The gallery shows 27 visually checked pairs from the 2016
+
+The gallery shows 33 visually checked pairs from the 2016
 reconstruction. Their scan grids were fitted with inverted contrast and
 independent horizontal and vertical cell pitches. The
 [comparison ledger](books/comparisons.csv) records the source links,
 index folios where available, and draft grid agreement. Pairs with
 uncertain cell alignment appear without a difference overlay.
+
+The [coverage checklist](books/vinciolo36-coverage.csv) tracks all 269 numbered
+CEPR chart IDs across the four digitised editions. Lettered variants are grouped
+under their numbered chart. The comparison ledger records the observed scan leaf
+and the index citation separately, since the same motif may appear on several leaves.
