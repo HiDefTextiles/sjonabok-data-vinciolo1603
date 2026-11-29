@@ -32,3 +32,11 @@ angle, cell pitch, and cell window for each reading. The comparisons
 record the PDF grid and panel used for the CEPR transcription. The
 cross-edition checklist also records separately published frame matches
 as component matches and identifies their original scan leaves.
+
+The [CEPR index transcription](books/vinciolo36-index.csv) covers all 269
+numbered charts and preserves the printed folio citations for 15 copies.
+For entries split across PDF pages, the reading-page link leads to the page
+with the actual citations. The [scan locations](books/vinciolo36-index-locations.csv)
+link those citations to individual scan leaves when a folio crosswalk is
+available. The [coverage checklist](books/vinciolo36-coverage.csv) records
+index-linked locations separately from visually reviewed draft grid pairs.
