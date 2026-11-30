@@ -252,8 +252,8 @@ S94,index-linked scan location,,,,,1587 BNF: R i j top lt | 1587 EEBO/BL: R i j 
 S95,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n52/mode/1up,,,1603 MET: N v lower lt,https://archive.org/details/Vinciolo36Years3/page/n104/mode/1up,https://archive.org/details/Vinciolo1603SecondesMET/page/n52/mode/1up
 S96,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n64/mode/1up,,,1603 MET: P ii j top rt,https://archive.org/details/Vinciolo36Years3/page/n104/mode/1up,https://archive.org/details/Vinciolo1603SecondesMET/page/n64/mode/1up
 M01,draft match,1603 MET,https://archive.org/details/Vinciolo1603SecondesMET/page/n18/mode/1up,,,1603 Harv: R ii j v | 1603 MET: D iii j,https://archive.org/details/Vinciolo36Years3/page/n104/mode/1up,https://archive.org/details/Vinciolo1603SecondesMET/page/n18/mode/1up
-M02,search indexed scan,,,,,1603 MET: F,https://archive.org/details/Vinciolo36Years3/page/n105/mode/1up,
-M03,search indexed scan,,,,,1588 MET: S ii j v,https://archive.org/details/Vinciolo36Years3/page/n105/mode/1up,
+M02,index-linked scan location,,,,,1603 MET: F,https://archive.org/details/Vinciolo36Years3/page/n105/mode/1up,https://images.metmuseum.org/CRDImages/dp/original/DP363893.jpg
+M03,index-linked scan location,,,,,1588 MET: S ii j v,https://archive.org/details/Vinciolo36Years3/page/n105/mode/1up,https://images.metmuseum.org/CRDImages/dp/original/DP364079.jpg
 M04,locate another indexed copy,,,,,1603 Harv: S ii j,https://archive.org/details/Vinciolo36Years3/page/n105/mode/1up,
 M05,locate another indexed copy,,,,,1603 Harv: S v,https://archive.org/details/Vinciolo36Years3/page/n105/mode/1up,
 M06,draft match,1589 Clark,https://archive.org/details/lessingvliersetn00vinc/page/n96/mode/1up,,,1589 Clark: r ii j,https://archive.org/details/Vinciolo36Years3/page/n105/mode/1up,https://archive.org/details/lessingvliersetn00vinc/page/n96/mode/1up
