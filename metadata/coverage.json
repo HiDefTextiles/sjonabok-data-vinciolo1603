@@ -3137,6 +3137,45 @@
           ],
           "rows": 45,
           "cols": 45
+        },
+        {
+          "grid_id": "vinciolo1603_37_p3",
+          "panel": "R37 left border",
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n37/mode/1up",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "parent_fit": {
+            "name": "n37_inverse",
+            "box": [
+              200,
+              360,
+              974,
+              1352
+            ],
+            "angle": -0.0,
+            "rows": 109,
+            "cols": 83,
+            "pitch_x": 9.113,
+            "pitch_y": 8.963,
+            "uncertain": 514,
+            "fill": 0.411,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            6,
+            5,
+            13,
+            93
+          ],
+          "transform": [
+            "transpose",
+            "flip vertical"
+          ],
+          "rows": 7,
+          "cols": 88
         }
       ]
     },
@@ -3645,6 +3684,46 @@
           ],
           "rows": 45,
           "cols": 45
+        },
+        {
+          "grid_id": "vinciolo1603_41_p3",
+          "panel": "R37 left border",
+          "scan_url": "https://archive.org/details/Vinciolo1603SecondesMET/page/n41/mode/1up",
+          "request_scale": 2,
+          "scan_dimensions": [
+            1241,
+            1754
+          ],
+          "parent_fit": {
+            "name": "n41_inverse",
+            "box": [
+              207,
+              359,
+              974,
+              1383
+            ],
+            "angle": -0.65,
+            "rows": 111,
+            "cols": 82,
+            "pitch_x": 9.367,
+            "pitch_y": 9.017,
+            "uncertain": 597,
+            "fill": 0.431,
+            "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch"
+          },
+          "source_cell_box": [
+            9,
+            23,
+            16,
+            111
+          ],
+          "transform": [
+            "transpose",
+            "flip vertical",
+            "flip horizontal"
+          ],
+          "rows": 7,
+          "cols": 88
         }
       ]
     },

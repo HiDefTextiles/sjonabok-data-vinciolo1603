@@ -1,6 +1,6 @@
 # Les Secondes Oeuvres, et Subtiles Inventions De Lingerie du Seigneur Federic de Vinciolo Venitien (1603)
 
-The [draft TXT gallery](https://hideftextiles.github.io/sjonabok-data-vinciolo1603/) contains 125 draft grids from 36 pages. The first-pass report covers all 77 scan pages. Candidate grid fit and motif boundaries still need review.
+The [draft TXT gallery](https://hideftextiles.github.io/sjonabok-data-vinciolo1603/) contains 127 draft grids from 36 pages. The first-pass report covers all 77 scan pages. Candidate grid fit and motif boundaries still need review.
 
 Federico de Vinciolo’s Secondes Oeuvres is a distinct work from the 1588 Les Singuliers. This pass covers visibly counted designs. Archive leaf numbers refer to the digital scan and may combine more than one original page.
 
@@ -14,7 +14,7 @@ Public-domain designs. Met Open Access source scans (CC0), linked here. [Holding
 
 
 
-The gallery shows 84 visually checked pairs from the 2016
+The gallery shows 86 visually checked pairs from the 2016
 reconstruction. Their scan grids were fitted with inverted contrast and
 independent horizontal and vertical cell pitches. The
 [comparison ledger](books/comparisons.csv) records the source links,
@@ -40,3 +40,8 @@ with the actual citations. The [scan locations](books/vinciolo36-index-locations
 link those citations to individual scan leaves when a folio crosswalk is
 available. The [coverage checklist](books/vinciolo36-coverage.csv) records
 index-linked locations separately from visually reviewed draft grid pairs.
+
+R37 has two candidate originals in this copy. The left border on I ii j
+(scan n37) agrees in 604 of 616 aligned cells. The left border on K ii j
+(scan n41) shares the same repeat and agrees in 553 of 616 cells across
+the full window. CEPR gives no historical folio for R37.
