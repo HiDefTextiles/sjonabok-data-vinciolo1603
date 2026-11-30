@@ -49,3 +49,17 @@ and the comparison ledger records both. CEPR gives no historical folio for R37.
 
 Additional scan matches include the mirrored RC16 and RC17 panels on
 leaf n56 and a 36-cell excerpt of the R56 repeat on leaf n58.
+
+### Reconstruction submotifs
+
+CEPR labels S09a, S10a, S21a, and S22a identify submotifs of S09, S10, S21,
+and S22. Each parent counts once in the coverage checklist. The
+[1587](https://github.com/HiDefTextiles/sjonabok-data-vinciolo1587/blob/main/books/component_references.csv)
+and [1588](https://github.com/HiDefTextiles/sjonabok-data-vinciolo1588/blob/main/books/component_references.csv)
+component ledgers already record the separate centres and frames for S21
+and S22.
+
+The proposed colour-layer TXT encoding uses `0` for background, `1` for
+the frame, `2` for the submotif, and `3` for a cell shared by both layers.
+Colours would identify components in the comparison. A layered grid would
+be a derived view alongside the binary transcription of the original.
