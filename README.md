@@ -41,10 +41,11 @@ link those citations to individual scan leaves when a folio crosswalk is
 available. The [coverage checklist](books/vinciolo36-coverage.csv) records
 index-linked locations separately from visually reviewed draft grid pairs.
 
-R37 has two candidate originals in this copy. The left border on I ii j
-(scan n37) agrees in 604 of 616 aligned cells. The left border on K ii j
-(scan n41) shares the same repeat and agrees in 553 of 616 cells across
-the full window. CEPR gives no historical folio for R37.
+The main match for R37 is the left border on I ii j (scan n37), with
+604 of 616 aligned cells agreeing. The left border on K ii j (scan n41)
+is a possible variant. It shares the same repeat and agrees in 553 of 616
+cells across the full window. The coverage checklist links to the main match,
+and the comparison ledger records both. CEPR gives no historical folio for R37.
 
 Additional scan matches include the mirrored RC16 and RC17 panels on
 leaf n56 and a 36-cell excerpt of the R56 repeat on leaf n58.
