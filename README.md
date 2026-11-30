@@ -63,3 +63,10 @@ The proposed colour-layer TXT encoding uses `0` for background, `1` for
 the frame, `2` for the submotif, and `3` for a cell shared by both layers.
 Colours would identify components in the comparison. A layered grid would
 be a derived view alongside the binary transcription of the original.
+
+[Vinciolo’s Lace](https://guillochon.github.io/vinciolo-lace/) independently
+traces 19 panels from the Met’s 1603 *Secondes Oeuvres* (accession 39.30).
+The [panel-to-scan crosswalk](books/vinciolo-lace-scan-crosswalk.csv) links
+each panel to its Internet Archive leaf. The website’s page numbers in
+this set are two lower than the Archive leaf numbers. For example, its
+page 37 recto corresponds to Archive leaf n39.

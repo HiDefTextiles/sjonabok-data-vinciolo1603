@@ -40,7 +40,8 @@
       "title": "Vinciolo’s Lace",
       "url": "https://guillochon.github.io/vinciolo-lace/",
       "source_type": "Computational reconstruction",
-      "scope": "Further grid readings from this edition, with separate text exports."
+      "scope": "Independent computational traces of 19 panels in the Met’s 1603 copy (39.30).",
+      "repository_url": "https://github.com/guillochon/oeis-results/tree/main/vinciolo-lace"
     }
   ],
   "provenance": [],
