@@ -1,6 +1,6 @@
 # Les Secondes Oeuvres, et Subtiles Inventions De Lingerie du Seigneur Federic de Vinciolo Venitien (1603)
 
-The [draft TXT gallery](https://sjonabok.github.io/sjonabok-data-vinciolo1603/) contains 130 draft grids from 36 pages. The first-pass report covers all 77 scan pages. Candidate grid fit and motif boundaries still need review.
+The [draft TXT gallery](https://sjonabok.github.io/data-vinciolo1603/) contains 130 draft grids from 36 pages. The first-pass report covers all 77 scan pages. Candidate grid fit and motif boundaries still need review.
 
 Federico de Vinciolo’s Secondes Oeuvres is a distinct work from the 1588 Les Singuliers. This pass covers visibly counted designs. Archive leaf numbers refer to the digital scan and may combine more than one original page.
 
@@ -8,7 +8,7 @@ Federico de Vinciolo’s Secondes Oeuvres is a distinct work from the 1588 Les S
 
 We read the [Internet Archive scan](https://archive.org/details/Vinciolo1603SecondesMET) through its page download endpoint, requesting scale 2 for selected chart readings. The [coverage ledger](metadata/coverage.json) records actual resolutions, exclusions and reader results. The [Sjónabók woodcut reader](https://github.com/sjonabok/Sjonabok/tree/b01139c3b76e56953350c69b91016346e196ed89/books/woodcut.py) produced counted-grid candidates. The chart ledger identifies the layout per grid.
 
-[Edition candidates](books/edition_candidates.csv) lists the 1603 Met folios cited in *Vinciolo—36 Years*. Folio and cell-level matching remain to be reviewed. The [1588 dataset](https://github.com/sjonabok/sjonabok-data-vinciolo1588) covers a separate work.
+[Edition candidates](books/edition_candidates.csv) lists the 1603 Met folios cited in *Vinciolo—36 Years*. Folio and cell-level matching remain to be reviewed. The [1588 dataset](https://github.com/sjonabok/data-vinciolo1588) covers a separate work.
 
 Public-domain designs. Met Open Access source scans (CC0), linked here. [Holding institution record](https://www.metmuseum.org/art/collection/search/358421).
 
@@ -54,8 +54,8 @@ leaf n56 and a 36-cell excerpt of the R56 repeat on leaf n58.
 
 CEPR labels S09a, S10a, S21a, and S22a identify submotifs of S09, S10, S21,
 and S22. Each parent counts once in the coverage checklist. The
-[1587](https://github.com/sjonabok/sjonabok-data-vinciolo1587/blob/main/books/component_references.csv)
-and [1588](https://github.com/sjonabok/sjonabok-data-vinciolo1588/blob/main/books/component_references.csv)
+[1587](https://github.com/sjonabok/data-vinciolo1587/blob/main/books/component_references.csv)
+and [1588](https://github.com/sjonabok/data-vinciolo1588/blob/main/books/component_references.csv)
 component ledgers already record the separate centres and frames for S21
 and S22.
 
