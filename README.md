@@ -6,7 +6,7 @@ Federico de Vinciolo’s Secondes Oeuvres is a distinct work from the 1588 Les S
 
 [Scan and copy IDs](books/scans.csv) identify each physical copy and its scan. [Chart source links](books/chart_sources.csv) attach readings to the source page. Future scans of this edition can be added to the same tables using a different scan ID.
 
-We read the [Internet Archive scan](https://archive.org/details/Vinciolo1603SecondesMET) through its page download endpoint, requesting scale 2 for selected chart readings. The [coverage ledger](metadata/coverage.json) records actual resolutions, exclusions and reader results. The [Sjónabók woodcut reader](https://github.com/sjonabok/Sjonabok/tree/b01139c3b76e56953350c69b91016346e196ed89/books/woodcut.py) produced counted-grid candidates. The chart ledger identifies the layout per grid.
+We read the [Internet Archive scan](https://archive.org/details/Vinciolo1603SecondesMET) through its page download endpoint, requesting scale 2 for selected chart readings. The [coverage ledger](metadata/coverage.json) records actual resolutions, exclusions and reader results. The [Sjónabók woodcut reader](https://github.com/sjonabok/digitiser/tree/b01139c3b76e56953350c69b91016346e196ed89/books/woodcut.py) produced counted-grid candidates. The chart ledger identifies the layout per grid.
 
 [Edition candidates](books/edition_candidates.csv) lists the 1603 Met folios cited in *Vinciolo—36 Years*. Folio and cell-level matching remain to be reviewed. The [1588 dataset](https://github.com/sjonabok/data-vinciolo1588) covers a separate work.
 
